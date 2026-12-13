@@ -6,38 +6,36 @@
 векторы с совместной плотностью $p(x,y)$. Требуется оценить взаимную
 информацию
 
-\[
+$$
 I(X;Y)=\mathbb{E}_{p(x,y)}
 \left[\log\frac{p(X,Y)}{p(X)p(Y)}\right]
 =h(Y)-h(Y\mid X)
-\]
+$$
 
 Рассмотрим регрессионную функцию
-$f:\mathbb{R}^{d_x}\to\mathbb{R}^{d_y}$, остаток регрессии
-$R=Y-f(X)$ и его ковариационную матрицу
-$\Sigma_R=\operatorname{Cov}(R)$.
+$f:\mathbb{R}^{d_x}\to\mathbb{R}^{d_y}$, остаток регрессии $R=Y-f(X)$ и его ковариационную матрицу $\Sigma_R=\operatorname{Cov}(R)$.
 
 Среднеквадратичная ошибка и оптимальный регрессор определяются как
 
-\[
+$$
 \operatorname{MSE}(f)=\mathbb{E}\|Y-f(X)\|_2^2
 \qquad f^*(X)=\mathbb{E}[Y\mid X]
-\]
+$$
 
 Используя свойства дифференциальной энтропии, можно получить
 две нижние оценки взаимной информации:
 
-\[
+$$
 I_{\mathrm{cov}}(f)=h(Y)-
 \frac{1}{2}\log\left((2\pi e)^{d_y}\det\Sigma_R\right)
-\]
+$$
 
-\[
+$$
 I_{\mathrm{MSE}}(f)=h(Y)-
 \frac{d_y}{2}\log\left(
 2\pi e\frac{\operatorname{MSE}(f)}{d_y}
 \right)
-\]
+$$
 
 Между ними выполняется соотношение
 
