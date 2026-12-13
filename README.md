@@ -17,7 +17,7 @@ $$
 Среднеквадратичная ошибка и оптимальный регрессор определяются как
 
 $$
-\operatorname{MSE}(f)=\mathbb{E}\|Y-f(X)\|_2^2
+\mathrm{MSE}(f)=\mathbb{E}\|Y-f(X)\|_2^2
 \qquad f^*(X)=\mathbb{E}[Y\mid X]
 $$
 
