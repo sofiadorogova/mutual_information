@@ -12,7 +12,7 @@ I(X;Y)=\mathbb{E}_{p(x,y)}
 =h(Y)-h(Y\mid X)
 $$
 
-Рассмотрим регрессионную функцию $f:\mathbb{R}^{d_x}\to\mathbb{R}^{d_y}$, остаток регрессии $R=Y-f(X)$ и его ковариационную матрицу $\Sigma_R=\operatorname{Cov}(R)$.
+Рассмотрим регрессионную функцию $f:\mathbb{R}^{d_x}\to\mathbb{R}^{d_y}$, остаток регрессии $R=Y-f(X)$ и его ковариационную матрицу $\Sigma_R=	\mathrm{Cov}(R)$.
 
 Среднеквадратичная ошибка и оптимальный регрессор определяются как
 
@@ -32,7 +32,7 @@ $$
 $$
 I_{\mathrm{MSE}}(f)=h(Y)-
 \frac{d_y}{2}\log\left(
-2\pi e\frac{\operatorname{MSE}(f)}{d_y}
+2\pi e\frac{\mathrm{MSE}(f)}{d_y}
 \right)
 $$
 
